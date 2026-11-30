@@ -1,0 +1,19 @@
+/*
+ * Shared design tokens. Import after `tailwindcss`:
+ *
+ *   @import 'tailwindcss';
+ *   @import '@w1n-nz/ui/theme.css';
+ */
+
+/* Tailwind skips node_modules by default, so point it at this package's components. */
+@source './';
+
+/* Placeholder values until the visual design is decided. */
+@theme {
+	--color-brand: #2563eb;
+	--color-surface: #ffffff;
+	--color-ink: #111827;
+	--color-muted: #4b5563;
+	--color-line: #e5e7eb;
+	--radius-card: 0.75rem;
+}
