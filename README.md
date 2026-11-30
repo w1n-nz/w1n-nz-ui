@@ -14,7 +14,7 @@ the visual design is decided.
 ## Install
 
 ```sh
-npm install github:w1n-nz/w1n-nz-ui#v0.1.0
+npm install github:w1n-nz/w1n-nz-ui#v0.2.0
 ```
 
 npm 12 refuses `github:` dependencies unless the project opts in, so put this in the project's `.npmrc`:
@@ -82,12 +82,15 @@ Consumers install a git tag, so a tag is a release: never move or delete one onc
 
    ```sh
    git checkout main && git pull
-   git tag -a v0.2.0 -m "v0.2.0"
-   git push origin v0.2.0
-   gh release create v0.2.0 --generate-notes
+   git tag -a vX.Y.Z -m "vX.Y.Z"
+   git push origin vX.Y.Z
+   gh release create vX.Y.Z --generate-notes
    ```
 
-4. Update a project by changing the tag in its `package.json`: `github:w1n-nz/w1n-nz-ui#v0.2.0`.
+4. Update a project by changing the tag in its `package.json`: `github:w1n-nz/w1n-nz-ui#vX.Y.Z`.
+
+Check that `package.json` says the same version as the tag before tagging. `v0.1.1` was tagged on the same commit as `v0.1.0`
+(the `package.json` still said 0.1.0), so treat 0.1.1 as skipped: the next release is `v0.2.0`.
 
 ## License
 
